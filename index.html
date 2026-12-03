@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Krishna Chilukuri | AI and Platform Engineer</title>
+  <meta name="description" content="Krishna Chilukuri, AI engineer and platform engineer building LLM systems, cloud infrastructure, and backend platforms.">
+  <meta name="theme-color" content="#000000">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="progressBar" id="progressBar"></div>
+  <div class="cursorGlow" id="cursorGlow"></div>
+
+  <nav class="nav" id="nav">
+    <a href="#top" class="navBrand" aria-label="Back to top">KC</a>
+    <div class="navLinks">
+      <a href="#journey">Journey</a>
+      <a href="#work">Work</a>
+      <a href="#writing">Writing</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero" id="top">
+    <div class="heroOrb orbA"></div>
+    <div class="heroOrb orbB"></div>
+    <div class="heroOrb orbC"></div>
+
+    <p class="eyebrow reveal">Hello, I am</p>
+    <h1 class="heroName reveal"><span class="gradientText">Krishna Chilukuri</span></h1>
+    <p class="heroRole reveal">I build <span class="typedWord" id="typedWord"></span><span class="caret">|</span></p>
+    <p class="heroSub reveal">AI engineer and platform engineer with 8+ years across LLM systems, cloud infrastructure, DevOps, and backend engineering.</p>
+
+    <div class="heroCtas reveal">
+      <a href="#work" class="btn primary">See the work</a>
+      <a href="#contact" class="btn ghost">Get in touch</a>
+    </div>
+
+    <div class="scrollHint" aria-hidden="true"><span></span></div>
+  </header>
+
+  <!-- STATS -->
+  <section class="stats">
+    <div class="statItem reveal">
+      <span class="statNumber" data-target="8" data-suffix="+">0</span>
+      <span class="statLabel">Years building software</span>
+    </div>
+    <div class="statItem reveal">
+      <span class="statNumber" data-target="3" data-suffix="">0</span>
+      <span class="statLabel">Degrees and certifications</span>
+    </div>
+    <div class="statItem reveal">
+      <span class="statNumber" data-target="1" data-suffix="">0</span>
+      <span class="statLabel">Craft beer brand founded</span>
+    </div>
+  </section>
+
+  <!-- JOURNEY: sticky storytelling -->
+  <section class="journey" id="journey">
+    <div class="journeyInner">
+      <div class="journeySticky">
+        <p class="chapterCount" id="chapterCount">01 / 03</p>
+        <h2 class="journeyTitle" id="journeyTitle">Evaluation, guardrails, and inference at scale.</h2>
+        <div class="chapterDots" id="chapterDots">
+          <span class="dot active"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+        </div>
+      </div>
+
+      <div class="journeySteps">
+        <article class="step active" data-title="Evaluation, guardrails, and inference at scale." data-count="01 / 03">
+          <p class="stepKicker">AI Software Engineer, Walturn</p>
+          <h3>LLM evaluation and guardrails.</h3>
+          <p>Built LLM evaluation pipelines with LangSmith and RAGAS, with regression gates in CI/CD across 50K+ monthly inferences. Added guardrails for prompt injection and PII redaction that cut unsafe responses by 90 percent, and deployed autoscaling GPU inference on AWS EKS that cut cost by 60 percent.</p>
+        </article>
+
+        <article class="step" data-title="Agentic AI on production Java and AWS backends." data-count="02 / 03">
+          <p class="stepKicker">Software Developer, Brink's Inc</p>
+          <h3>Multi agent workflows and RAG pipelines.</h3>
+          <p>Designed multi agent workflows with CrewAI and LangGraph, built FAISS based RAG pipelines, and scaled vLLM inference with batching and caching. Also built Spring Boot REST APIs for quotes, policies, and payments, plus Node.js microservices on AWS Lambda.</p>
+        </article>
+
+        <article class="step" data-title="Enterprise backends that think." data-count="03 / 03">
+          <p class="stepKicker">Insurance technology</p>
+          <h3>Java services, AWS Lambda, and LLMs in production.</h3>
+          <p>As a Software Developer at Jackson National Life Insurance, I built Java Spring Boot APIs and AWS Lambda microservices, wrote SQL data workflows, shipped LLM and RAG integrations, and delivered Tableau dashboards for insurance systems.</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK -->
+  <section class="work" id="work">
+    <div class="sectionHead reveal">
+      <p class="eyebrow">Selected work</p>
+      <h2 class="sectionTitle">Things I have built.</h2>
+    </div>
+
+    <div class="cardGrid">
+      <article class="card reveal tiltCard">
+        <div class="cardGlow"></div>
+        <p class="cardTag">Open source</p>
+        <h3 class="cardTitle">Vyayamsala</h3>
+        <p class="cardText">A fitness project built in the open, with the full source available on GitHub.</p>
+        <details class="cardDetails">
+         <summary>View details</summary>
+         <p>Vyayamsala is a fitness tracking app for iOS and Android, built with React Native and Expo. Its backend runs as Node.js microservices on AWS, covering sign-in, workouts, user profiles, cloud sync, and an AI coach called Guru that generates training programs and answers questions.</p>
+         <p>Privacy is built in. Local data is encrypted on the device, sign-in uses passkeys instead of passwords, and cloud backups are encrypted before they leave the phone.</p>
+        </details>
+          <a class="cardLink" href="https://github.com/krishnachilukuri-ai/vyayamsala" target="_blank" rel="noopener">View on GitHub</a>
+        </details>
+      </article>
+    </div>
+  </section>
+
+  <!-- WRITING -->
+  <section class="writing" id="writing">
+    <div class="sectionHead reveal">
+      <p class="eyebrow">Writing</p>
+      <h2 class="sectionTitle">Ideas on AI in practice.</h2>
+      <p class="writingIntro">Articles published on Walturn's insights page.</p>
+    </div>
+
+    <div class="writingList">
+      <a class="writingItem reveal" href="https://www.walturn.com/insights/why-turkey%E2%80%99s-strongest-ai-opportunity-may-be-to-become-europe%E2%80%99s-most-trusted-industrial-execution-layer" target="_blank" rel="noopener">
+        <span class="writingDate">Oct 12, 2026</span>
+        <h3 class="writingTitle">Why Turkey's strongest AI opportunity may be to become Europe's most trusted industrial execution layer</h3>
+        <p class="writingTopic">How Turkey could lead in deploying industrial AI that holds up in factories, with buyers, and under audits.</p>
+        <span class="writingArrow" aria-hidden="true">&rarr;</span>
+      </a>
+
+      <a class="writingItem reveal" href="https://www.walturn.com/insights/the-rise-of-sovereign-ai-in-the-gulf" target="_blank" rel="noopener">
+        <span class="writingDate">Oct 1, 2026</span>
+        <h3 class="writingTitle">The Rise of Sovereign AI in the Gulf</h3>
+        <p class="writingTopic">Gulf countries building the systems that will shape how AI runs at scale.</p>
+        <span class="writingArrow" aria-hidden="true">&rarr;</span>
+      </a>
+
+      <a class="writingItem reveal" href="https://www.walturn.com/insights/payment-intelligence-in-regulated-markets" target="_blank" rel="noopener">
+        <span class="writingDate">Sep 29, 2026</span>
+        <h3 class="writingTitle">Payment Intelligence in Regulated Markets</h3>
+        <p class="writingTopic">Using AI in payments to improve decisions while keeping trust, control, and resilience.</p>
+        <span class="writingArrow" aria-hidden="true">&rarr;</span>
+      </a>
+
+      <a class="writingItem reveal" href="https://www.walturn.com/insights/protecting-proprietary-data-when-using-ai-tools-confidentiality-architecture-in-the-age-of-foundation-models" target="_blank" rel="noopener">
+        <span class="writingDate">Jul 25, 2026</span>
+        <h3 class="writingTitle">Protecting Proprietary Data When Using AI Tools</h3>
+        <p class="writingTopic">Major threats to AI systems and the governance strategies that make AI solutions secure and compliant.</p>
+        <span class="writingArrow" aria-hidden="true">&rarr;</span>
+      </a>
+
+      <a class="writingItem reveal" href="https://www.walturn.com/insights/velocity-and-stability-in-ai-assisted-software-development-2" target="_blank" rel="noopener">
+        <span class="writingDate">Jul 23, 2026</span>
+        <h3 class="writingTitle">Velocity and Stability in AI-Assisted Software Development</h3>
+        <p class="writingTopic">AI speeds up software development, but without structural governance that speed creates fragility.</p>
+        <span class="writingArrow" aria-hidden="true">&rarr;</span>
+      </a>
+
+      <a class="writingItem reveal" href="https://www.walturn.com/insights/building-fail-safes-for-ai-driven-systems-engineering-resilience-in-the-age-of-autonomous-decision-making" target="_blank" rel="noopener">
+        <span class="writingDate">Mar 26, 2026</span>
+        <h3 class="writingTitle">Building Fail-Safes for AI-Driven Systems</h3>
+        <p class="writingTopic">Designing fail-safes to handle AI uncertainty and prevent cascading system failures.</p>
+        <span class="writingArrow" aria-hidden="true">&rarr;</span>
+      </a>
+
+      <a class="writingItem reveal" href="https://www.walturn.com/insights/responsible-ai-what-it-means-in-practice" target="_blank" rel="noopener">
+        <span class="writingDate">Mar 26, 2026</span>
+        <h3 class="writingTitle">Responsible AI: What It Means in Practice</h3>
+        <p class="writingTopic">Treating responsible AI as enforceable system governance rather than abstract ethics.</p>
+        <span class="writingArrow" aria-hidden="true">&rarr;</span>
+      </a>
+
+      <a class="writingItem reveal" href="https://www.walturn.com/insights/ai-for-hr-resume-screening-done-responsibly" target="_blank" rel="noopener">
+        <span class="writingDate">Mar 5, 2026</span>
+        <h3 class="writingTitle">AI for HR: Resume Screening Done Responsibly</h3>
+        <p class="writingTopic">Using AI resume screening to move faster while requiring measurable fairness, monitoring, and human accountability.</p>
+        <span class="writingArrow" aria-hidden="true">&rarr;</span>
+      </a>
+    </div>
+
+    <div class="writingFooter reveal">
+      <a href="https://www.walturn.com/author/krishna-chilukuri" class="btn ghost" target="_blank" rel="noopener">See all on Walturn</a>
+    </div>
+  </section>
+
+  <!-- SKILLS: marquee -->
+  <section class="skills" id="skills">
+    <div class="sectionHead reveal">
+      <p class="eyebrow">Toolkit</p>
+      <h2 class="sectionTitle">What I work with.</h2>
+    </div>
+
+    <div class="marquee">
+      <div class="marqueeTrack">
+        <span>LLM systems</span><span>RAG pipelines</span><span>Java</span><span>Spring Boot</span><span>AWS Lambda</span><span>Microservices</span><span>Azure</span><span>Cloud infrastructure</span><span>DevOps</span><span>SQL</span><span>Tableau</span><span>Backend engineering</span>
+        <span>LLM systems</span><span>RAG pipelines</span><span>Java</span><span>Spring Boot</span><span>AWS Lambda</span><span>Microservices</span><span>Azure</span><span>Cloud infrastructure</span><span>DevOps</span><span>SQL</span><span>Tableau</span><span>Backend engineering</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- OFF THE CLOCK -->
+  <section class="offClock">
+    <div class="offClockCard reveal">
+      <p class="eyebrow">Off the clock</p>
+      <h2 class="offClockTitle">We brew our own beer.</h2>
+      <p class="offClockText">What started as a home brewing hobby accidentally landed on liquor store shelves in Texas. It has since reached the Middle East, and it is expanding into Europe.</p>
+      <p class="offClockBrand">Arka Beer</p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="contactInner reveal">
+      <p class="eyebrow">Next chapter</p>
+      <h2 class="contactTitle">Building toward <span class="gradientText">solution architecture.</span></h2>
+      <p class="contactText">Open to conversations about AI platforms, cloud architecture, and the teams building them.</p>
+      <div class="heroCtas">
+        <a href="resume.pdf" class="btn primary" download>Download resume</a>
+        <a href="https://github.com/krishnachilukuri-ai" class="btn ghost" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>Krishna Chilukuri. Built with plain HTML, CSS, and JavaScript.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
